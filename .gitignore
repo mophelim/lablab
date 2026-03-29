@@ -1,0 +1,38 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+app/build/
+gradle/
+gradlew
+gradlew.bat
+local.properties
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.nav/
+.classpath
+.project
+.settings/
+.cxx/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build artifacts
+*.apk
+*.ap_
+*.dex
+*.class
+*/out/
+*.log
